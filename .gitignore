@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+.mypy_cache/
+.pytest_cache/
+ 
+# Project data (never commit user data)
+data/expenses.json
+data/*.bak
+data/*.tmp
+ 
+# IDE
+.vscode/
+.idea/
+*.swp
